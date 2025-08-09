@@ -1,0 +1,14 @@
+﻿{
+  "Name": "ACME System 1",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "NDvD4I1klUuGVughy7KZlQ",
+  "Reference": "Se9MrdGTekWidfheuweknw/NDvD4I1klUuGVughy7KZlQ",
+  "ParentRef": "Se9MrdGTekWidfheuweknw/k0KeuJLQ-0G8c4AlJ4GTcg",
+  "Created": "2025-07-30T14:54:18.265199Z",
+  "Updated": "2025-07-30T14:54:18.265199Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

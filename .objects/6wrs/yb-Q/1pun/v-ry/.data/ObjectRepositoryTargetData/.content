@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6sL7kbE870ao0YU-T-Y-UA" Reference="Se9MrdGTekWidfheuweknw/v-ryURm8LES3NVBj-zqlBg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/106967304" CVScreenId="073a7d46-405f-4336-9b69-86ae8feb7192" CvElementArea="64, 495, 436, 70" CvType="InputBox" DesignTimeRectangle="66, 498, 435, 67" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='newComment' tag='TEXTAREA' type='text' class='form-control' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="fb26c6b1-61fd-47e7-bec7-d3168f2aa706" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;html title='*Update Work Item*' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="073a7d46-405f-4336-9b69-86ae8feb7192" CvTextArea="64, 468, 137, 17" CvTextArgument="Add Comments:" CvType="Text" DesignTimeRectangle="66, 466, 135, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='' aaname='Add Comments:' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Add Comments:' /&gt;" Guid="b9ca6a20-5fcd-4f37-bb21-f09be0b5d138" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="03bbcb50-e737-4679-b00c-9a6cc24eeeb5" CvElementArea="63, 431, 436, 69" CvType="InputBox" DesignTimeRectangle="66, 433, 435, 67" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='newComment' tag='TEXTAREA' /&gt;" Guid="1e7a7f2a-3bc2-4ab2-af9f-388e69279404" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="dfc34b6db6e8e5809d80fcff8d493bcd.png" xmlns="">0iwyGyMbJYUuNGtDYE54coA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

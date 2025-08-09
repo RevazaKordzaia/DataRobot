@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge VB.NET syntax correction",
+  "Type": "App",
+  "Id": "pSzK6eRr10C0DrEQAMRhcg",
+  "Reference": "Se9MrdGTekWidfheuweknw/pSzK6eRr10C0DrEQAMRhcg",
+  "Created": "2025-08-02T21:38:08.984755Z",
+  "Updated": "2025-08-02T21:38:08.984755Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

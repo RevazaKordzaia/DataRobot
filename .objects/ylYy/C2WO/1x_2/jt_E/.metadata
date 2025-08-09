@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Add Comments",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "jt_EQJ7HXE6Y7JMmYnkNwA",
+  "Reference": "Se9MrdGTekWidfheuweknw/jt_EQJ7HXE6Y7JMmYnkNwA",
+  "ParentRef": "Se9MrdGTekWidfheuweknw/1x_2mI_5qUeSFZ3htbQxlw",
+  "Created": "2025-07-31T12:54:48.5007621Z",
+  "Updated": "2025-07-31T12:54:48.5007621Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

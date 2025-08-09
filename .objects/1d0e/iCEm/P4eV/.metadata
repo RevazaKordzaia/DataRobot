@@ -1,0 +1,13 @@
+﻿{
+  "Name": "ACME1.xlsx - WPS Office",
+  "Type": "Screen",
+  "Id": "P4eVL6PDu0adbf_T_6jU2g",
+  "Reference": "Se9MrdGTekWidfheuweknw/P4eVL6PDu0adbf_T_6jU2g",
+  "ParentRef": "Se9MrdGTekWidfheuweknw/iCEmG5ic5UGFQmdow1NpuA",
+  "Created": "2025-08-02T12:46:35.2911502Z",
+  "Updated": "2025-08-02T12:46:35.2911502Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

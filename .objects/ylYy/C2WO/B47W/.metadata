@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ACME System 1 - Work Items(3)",
+  "Type": "Screen",
+  "Id": "B47W1hHni0CZIG6b-2WKqw",
+  "Reference": "Se9MrdGTekWidfheuweknw/B47W1hHni0CZIG6b-2WKqw",
+  "ParentRef": "Se9MrdGTekWidfheuweknw/C2WO6cOxWEKsoc63GhYAvg",
+  "Created": "2025-07-31T12:34:34.5483561Z",
+  "Updated": "2025-07-31T12:34:34.5483561Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dHwnpgAJoEu0qUK7HKOEmQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="chatgpt.com/c/688de48e-8420-8001-98e2-cbb7ee7fbe6a" CVScreenId="0b095431-c21c-4511-9826-585a1ffa3b70" CvTextArea="32, 610, 201, 17" CvTextArgument="UiPath element not found" CvType="Text" DesignTimeRectangle="34, 607, 199, 23" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='UiPath element not found' parentid='history' tag='SPAN' /&gt;" Guid="fb5c413e-0f08-4456-9625-aa4f88209222" ScopeSelectorArgument="&lt;html app='msedge.exe' title='VB.NET syntax correction' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7d1ac871d1e9f08a82bd9a4128414c3a.png" xmlns="">0bJVi2bMaY0WBJnPqZF_XJQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

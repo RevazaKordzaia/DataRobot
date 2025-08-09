@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TTrgZpVNGUG76eDzC0m8JQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items" CVScreenId="39845044-cb46-4608-933a-71c9ba0af3d0" CvElementArea="1546, 1027, 34, 34" CvType="Icon" DesignTimeRectangle="1550, 1029, 27, 28" ElementType="Text" FullSelectorArgument="&lt;webctrl aria-label='Next »' tag='A' /&gt;" Guid="3f9a9584-0806-4ef4-adc4-86b0031e2f93" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB8AAAAgCAYAAADqgqNBAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAHfSURBVFhH1ZcxS8NAGIb7V1wVEUEEsQoOoovo4CQoCor/QSeddVQcxM1dF6c6Cv4Bxbo4Sds0pknOphUsr7zClfQuydUmGnzhpTT57nvucnffJQXkqIJ64S/1P+CdTgdBEMB1Xdi2DcuyUKvVvn/5n9d5n3H9yghnMt/3Ua1We0ywtHqP8f10IhHOkcjkYZjJMp7tkxQLF0L8GKqa7ZknTpFwNqhUKlqyQcw8cR3Q4HxUaUesmvmipqAHzkWiNszS6iLsgctVrTaSrjd8+K6DesQ9k+UuCKsLZ69M4MezDWwdl/DSbKPpObAtPS7JzB8efRdumuu6K/B0uojC6DTm52axfniNB6uNwG/gra7HR1md+y6cFSoJTjueQPn2Ans7S5gvzmByfAKr+5e4f31H692DY+ttVDg5Gpwl0gSnbacBTwRoeWWUzg+wu1zE0PAIFraPcPMsIBI6wPzkaHBZq/u25cAPPvAJoHV3grWVKYwVNnElPDhqbMjkaHA1KM5pRi49EDztnEtrcNNjz2K105GP3bTgstrnkQuun62WpsLRsVvNVGSycGyRMZXXLBxbXinTwZLGzBt7sFC5HqnUb8y9OtdSGpzK7TVKKrcXSKncXp2lcvtoCCuXz6Xf1BdCO6ZK5Bej+QAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9c0170844eb024367a17178c2347dac8.png" xmlns="">0luOMoSvBjE6VI97zIOCyiQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

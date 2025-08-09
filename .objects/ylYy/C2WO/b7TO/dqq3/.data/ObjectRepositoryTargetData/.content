@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NLHCDVx0mkWVjR1jR3AFag" Reference="Se9MrdGTekWidfheuweknw/dqq3iIx1UU6r6DJETCuSww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/update/106967304" DesignTimeRectangle="8, 0, 569, 844" FullSelectorArgument="&lt;ctrl name='ACME System 1 - Google Chrome - vano' role='pane' /&gt;&lt;ctrl idx='2' role='pane' /&gt;" Guid="1ea34688-66af-4fbc-b569-a55c2ba265bb" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Google Chrome' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Visible" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="940da7d442d2c111389c42bb5f060997.png" xmlns="">05c7xGJI86Ei32xbVJ8i_4Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

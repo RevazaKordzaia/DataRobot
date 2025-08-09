@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Add Comments(2)",
+  "Type": "Element",
+  "Id": "Jex9LyUIlkm3xH3DPuZHEg",
+  "Reference": "Se9MrdGTekWidfheuweknw/Jex9LyUIlkm3xH3DPuZHEg",
+  "ParentRef": "Se9MrdGTekWidfheuweknw/1punC95xCkq2h5MwUVG0hQ",
+  "Created": "2025-07-31T11:40:43.7177381Z",
+  "Updated": "2025-07-31T11:40:43.7177381Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

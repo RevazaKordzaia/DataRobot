@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge VB.NET syntax correction",
+  "Type": "Screen",
+  "Id": "y_uLc_KAW0iDeMUUaACwBg",
+  "Reference": "Se9MrdGTekWidfheuweknw/y_uLc_KAW0iDeMUUaACwBg",
+  "ParentRef": "Se9MrdGTekWidfheuweknw/fL7VFyKk4UCmHl0BQzM9_g",
+  "Created": "2025-08-02T21:38:09.0084488Z",
+  "Updated": "2025-08-02T21:38:09.0084488Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

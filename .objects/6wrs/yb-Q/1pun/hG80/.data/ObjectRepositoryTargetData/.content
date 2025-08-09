@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IJHV3CKH9ECTw4nihMU3eQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/login" CVScreenId="bf52635c-a818-40e1-a64c-eeb4cd9e0630" CvTextArea="1631, 205, 50, 20" CvTextArgument="Log In" CvType="Text" DesignTimeRectangle="1614, 182, 86, 63" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Log In' parentid='bs-example-navbar-collapse-1' tag='A' /&gt;" Guid="d063a587-cd46-407c-b1da-123a7622c63a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bf52635c-a818-40e1-a64c-eeb4cd9e0630" CvTextArea="1631, 205, 50, 20" CvTextArgument="Log In" CvType="Text" DesignTimeRectangle="1631, 204, 50, 21" ElementType="Text" Guid="fa3a7a98-c0e7-4d52-bc57-96c21f64dd0b" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="cee1cb4cb99e0f0b8d77edc3ac8ffcd3.png" xmlns="">0kxBlr5Oz2Eyq8OppjDza6g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
